@@ -1,6 +1,3 @@
-
-//window.onload = function () {
-
     const palos = ["sword", "pica", "heart", "diamond"];
     const simbolos = ["♠", "♣", "♥", "♦"];
 
@@ -17,4 +14,3 @@
     document.querySelector(".bottom").innerHTML = simbolos[paloRandom];
     document.querySelector(".number").innerHTML = valores[valorRandom];
 
-//}
