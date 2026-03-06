@@ -1,5 +1,47 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background:green;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.card{
+    width:200px;
+    height:300px;
+    background:white;
+    border-radius:10px;
+    position:relative;
+    font-size:40px;
+}
+
+.top{
+    position:absolute;
+    top:10px;
+    left:10px;
+}
+
+.number{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:70px;
+}
+
+.bottom{
+    position:absolute;
+    bottom:10px;
+    right:10px;
+    transform:rotate(180deg);
+}
+
+.heart, .diamond {
+    color:rgb(255, 0, 0);
+}
+
+.pica , .sword {
+    color:black;
 }
